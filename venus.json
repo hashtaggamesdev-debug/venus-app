@@ -1,0 +1,19 @@
+{
+  "versionCode": 4,
+  "versionName": "0.4.0",
+  "apk": "venus-0.4.0.apk",
+  "size": 2349311,
+  "sha256": "6bb89dd8fde89e2f2fc09b364766e00f237d48535138306d6bbcc0a0f5377123",
+  "minSdk": 26,
+  "notes": {
+    "fr": [
+      "Recherche et téléchargement des mises à jour depuis l'application"
+    ],
+    "en": [
+      "Check for updates and download them from the app"
+    ],
+    "ar": [
+      "البحث عن التحديثات وتنزيلها من داخل التطبيق"
+    ]
+  }
+}
