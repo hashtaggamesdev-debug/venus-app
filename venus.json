@@ -1,19 +1,37 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4.0",
-  "apk": "venus-0.4.0.apk",
-  "size": 2349311,
-  "sha256": "6bb89dd8fde89e2f2fc09b364766e00f237d48535138306d6bbcc0a0f5377123",
+  "versionCode": 5,
+  "versionName": "0.5.0",
+  "apk": "venus-0.5.0.apk",
+  "size": 2369307,
+  "sha256": "79bdd3d789c8bf93cab0bbc06c7eabf3fb1dd964f559172bd90bbcfc170121a7",
   "minSdk": 26,
   "notes": {
     "fr": [
-      "Recherche et téléchargement des mises à jour depuis l'application"
+      "Les boutons de validation ne sont plus cachés par la barre du bas",
+      "Répétition chaque mois, et plus de dates comprises : « chaque lundi », « le 5 », « midi »",
+      "Une facture impayée reste affichée en retard",
+      "Budget : changer le total et revoir les mois passés",
+      "Courses : appui long pour renommer un article ou changer son rayon",
+      "Saisie fermée par erreur : « Annuler » la rétablit",
+      "Meilleur usage avec un lecteur d'écran, un clavier ou un téléphone couché"
     ],
     "en": [
-      "Check for updates and download them from the app"
+      "Confirm buttons are no longer hidden by the bottom bar",
+      "Monthly repeats, and more dates understood: \"every monday\", \"the 5th\", \"noon\"",
+      "An unpaid bill stays visible as overdue",
+      "Budget: change the total and look back at past months",
+      "Shopping: press and hold to rename an item or change its aisle",
+      "Closed by mistake? \"Undo\" brings back what you typed",
+      "Works better with a screen reader, a keyboard or the phone on its side"
     ],
     "ar": [
-      "البحث عن التحديثات وتنزيلها من داخل التطبيق"
+      "لم تعد أزرار التأكيد مخفية خلف الشريط السفلي",
+      "تكرار شهري وفهم تواريخ أكثر: «كل الاثنين»، «يوم 5»، «منتصف النهار»",
+      "الفاتورة غير المدفوعة تبقى ظاهرة كمتأخرة",
+      "الميزانية: تغيير المجموع ومراجعة الأشهر السابقة",
+      "المشتريات: اضغطي مطولًا لتغيير اسم صنف أو قسمه",
+      "أُغلقت الكتابة بالخطأ؟ زر التراجع يعيدها",
+      "استعمال أسهل مع قارئ الشاشة ولوحة المفاتيح والهاتف الأفقي"
     ]
   }
 }
