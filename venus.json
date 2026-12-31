@@ -1,28 +1,28 @@
 {
-  "versionCode": 20,
-  "versionName": "0.18.0",
-  "apk": "venus-0.18.0.apk",
-  "size": 8558276,
-  "sha256": "bbae0da6ecc760d993d50d20c9c0e7156b6eccdfd9e5841d1e51f3de23da30d3",
+  "versionCode": 21,
+  "versionName": "0.20.0",
+  "apk": "venus-0.20.0.apk",
+  "size": 9767533,
+  "sha256": "65fd89b8b37cb79bb43fc5f5a0f8fc4d8b990d2be99c1bfda29988f95799e46c",
   "minSdk": 26,
   "notes": {
     "fr": [
-      "Mes courses refaite : 15 rayons, et un mode « Je suis au magasin » qui suit votre chemin",
-      "Venus pense à ce que vous rachetez souvent et à ce qui va ensemble, et dit pourquoi",
-      "Paniers prêts, prix retenus et total estimé, comparé à votre budget",
-      "Partagez votre liste, ou envoyez à Venus celle reçue par message"
+      "Nouvelle rubrique Mes menus : 36 recettes faciles, avec des ingrédients de partout",
+      "Une idée pour ce soir, ou les dîners de toute la semaine en un geste",
+      "Les ingrédients partent dans Mes courses, additionnés pour le nombre de personnes",
+      "« Avec ce que j'ai » trouve une recette dans votre cuisine ; vos préférences sont respectées"
     ],
     "en": [
-      "My shopping, redone: 15 aisles, and an \"I'm at the shop\" mode that follows your route",
-      "Venus thinks of what you buy often and what goes together, and says why",
-      "Ready baskets, remembered prices and an estimated total against your budget",
-      "Share your list, or send Venus one you received in a message"
+      "New section, My menus: 36 easy recipes with ingredients found everywhere",
+      "An idea for tonight, or a whole week of dinners in one tap",
+      "Ingredients go to My shopping, added up for the number of people",
+      "\"With what I have\" finds a recipe in your kitchen; your preferences are respected"
     ],
     "ar": [
-      "مشترياتي بحلّة جديدة: 15 قسمًا، ووضع «أنا في المتجر» يتبع طريقكِ",
-      "تفكّر Venus في ما تشترينه غالبًا وما يناسب بعضه، وتذكر السبب",
-      "سلال جاهزة، وأسعار محفوظة، ومجموع تقديري مقارنة بميزانيتكِ",
-      "شاركي قائمتكِ، أو أرسلي إلى Venus قائمة وصلتكِ في رسالة"
+      "قسم جديد، وجباتي: 36 وصفة سهلة بمكونات متوفرة في كل مكان",
+      "فكرة لهذا المساء، أو عشاء الأسبوع كله بلمسة واحدة",
+      "تُضاف المكونات إلى مشترياتي مجموعة حسب عدد الأشخاص",
+      "«بما لديّ» يجد وصفة من مطبخكِ، مع مراعاة تفضيلاتكِ"
     ]
   }
 }
