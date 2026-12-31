@@ -1,28 +1,28 @@
 {
-  "versionCode": 19,
-  "versionName": "0.17.0",
-  "apk": "venus-0.17.0.apk",
-  "size": 8497808,
-  "sha256": "d1bf9be1e2e41ab958c62128b2b1d5e2b11d9cb94f16e667b7353d4059feb978",
+  "versionCode": 20,
+  "versionName": "0.18.0",
+  "apk": "venus-0.18.0.apk",
+  "size": 8558276,
+  "sha256": "bbae0da6ecc760d993d50d20c9c0e7156b6eccdfd9e5841d1e51f3de23da30d3",
   "minSdk": 26,
   "notes": {
     "fr": [
-      "Ma séance refaite : 170 exercices en images, un programme selon vos objectifs, votre âge, votre niveau et votre temps",
-      "Mes rappels refait : toutes les fréquences, plusieurs alertes par rappel et vue du mois",
-      "Mes bons plans : prix barrés, enseignes suivies, économies du mois, et mise à jour par Internet",
-      "Vos données et votre historique sont gardés. Une séance déjà commencée est à relancer"
+      "Mes courses refaite : 15 rayons, et un mode « Je suis au magasin » qui suit votre chemin",
+      "Venus pense à ce que vous rachetez souvent et à ce qui va ensemble, et dit pourquoi",
+      "Paniers prêts, prix retenus et total estimé, comparé à votre budget",
+      "Partagez votre liste, ou envoyez à Venus celle reçue par message"
     ],
     "en": [
-      "My workout, redone: 170 exercises in pictures, a programme that fits your goals, age, level and time",
-      "My reminders, redone: any frequency, several alerts per reminder and a month view",
-      "My deals: previous prices, shops you follow, monthly savings, and updates over the Internet",
-      "Your data and history are kept. A session already started has to be restarted"
+      "My shopping, redone: 15 aisles, and an \"I'm at the shop\" mode that follows your route",
+      "Venus thinks of what you buy often and what goes together, and says why",
+      "Ready baskets, remembered prices and an estimated total against your budget",
+      "Share your list, or send Venus one you received in a message"
     ],
     "ar": [
-      "تمريني بحلّة جديدة: 170 تمرينًا بالصور، وبرنامج يناسب أهدافكِ وعمركِ ومستواكِ ووقتكِ",
-      "تذكيراتي بحلّة جديدة: كل أنواع التكرار، وعدة تنبيهات لكل تذكير، وعرض الشهر",
-      "العروض: السعر السابق، ومتاجركِ المفضلة، وتوفير الشهر، وتحديث عبر الإنترنت",
-      "بياناتكِ وسجلّكِ محفوظة. الحصة التي بدأت قبل التحديث يجب إعادة بدئها"
+      "مشترياتي بحلّة جديدة: 15 قسمًا، ووضع «أنا في المتجر» يتبع طريقكِ",
+      "تفكّر Venus في ما تشترينه غالبًا وما يناسب بعضه، وتذكر السبب",
+      "سلال جاهزة، وأسعار محفوظة، ومجموع تقديري مقارنة بميزانيتكِ",
+      "شاركي قائمتكِ، أو أرسلي إلى Venus قائمة وصلتكِ في رسالة"
     ]
   }
 }
