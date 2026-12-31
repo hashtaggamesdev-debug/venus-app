@@ -1,37 +1,28 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5.0",
-  "apk": "venus-0.5.0.apk",
-  "size": 2369307,
-  "sha256": "79bdd3d789c8bf93cab0bbc06c7eabf3fb1dd964f559172bd90bbcfc170121a7",
+  "versionCode": 19,
+  "versionName": "0.17.0",
+  "apk": "venus-0.17.0.apk",
+  "size": 8497808,
+  "sha256": "d1bf9be1e2e41ab958c62128b2b1d5e2b11d9cb94f16e667b7353d4059feb978",
   "minSdk": 26,
   "notes": {
     "fr": [
-      "Les boutons de validation ne sont plus cachés par la barre du bas",
-      "Répétition chaque mois, et plus de dates comprises : « chaque lundi », « le 5 », « midi »",
-      "Une facture impayée reste affichée en retard",
-      "Budget : changer le total et revoir les mois passés",
-      "Courses : appui long pour renommer un article ou changer son rayon",
-      "Saisie fermée par erreur : « Annuler » la rétablit",
-      "Meilleur usage avec un lecteur d'écran, un clavier ou un téléphone couché"
+      "Ma séance refaite : 170 exercices en images, un programme selon vos objectifs, votre âge, votre niveau et votre temps",
+      "Mes rappels refait : toutes les fréquences, plusieurs alertes par rappel et vue du mois",
+      "Mes bons plans : prix barrés, enseignes suivies, économies du mois, et mise à jour par Internet",
+      "Vos données et votre historique sont gardés. Une séance déjà commencée est à relancer"
     ],
     "en": [
-      "Confirm buttons are no longer hidden by the bottom bar",
-      "Monthly repeats, and more dates understood: \"every monday\", \"the 5th\", \"noon\"",
-      "An unpaid bill stays visible as overdue",
-      "Budget: change the total and look back at past months",
-      "Shopping: press and hold to rename an item or change its aisle",
-      "Closed by mistake? \"Undo\" brings back what you typed",
-      "Works better with a screen reader, a keyboard or the phone on its side"
+      "My workout, redone: 170 exercises in pictures, a programme that fits your goals, age, level and time",
+      "My reminders, redone: any frequency, several alerts per reminder and a month view",
+      "My deals: previous prices, shops you follow, monthly savings, and updates over the Internet",
+      "Your data and history are kept. A session already started has to be restarted"
     ],
     "ar": [
-      "لم تعد أزرار التأكيد مخفية خلف الشريط السفلي",
-      "تكرار شهري وفهم تواريخ أكثر: «كل الاثنين»، «يوم 5»، «منتصف النهار»",
-      "الفاتورة غير المدفوعة تبقى ظاهرة كمتأخرة",
-      "الميزانية: تغيير المجموع ومراجعة الأشهر السابقة",
-      "المشتريات: اضغطي مطولًا لتغيير اسم صنف أو قسمه",
-      "أُغلقت الكتابة بالخطأ؟ زر التراجع يعيدها",
-      "استعمال أسهل مع قارئ الشاشة ولوحة المفاتيح والهاتف الأفقي"
+      "تمريني بحلّة جديدة: 170 تمرينًا بالصور، وبرنامج يناسب أهدافكِ وعمركِ ومستواكِ ووقتكِ",
+      "تذكيراتي بحلّة جديدة: كل أنواع التكرار، وعدة تنبيهات لكل تذكير، وعرض الشهر",
+      "العروض: السعر السابق، ومتاجركِ المفضلة، وتوفير الشهر، وتحديث عبر الإنترنت",
+      "بياناتكِ وسجلّكِ محفوظة. الحصة التي بدأت قبل التحديث يجب إعادة بدئها"
     ]
   }
 }
