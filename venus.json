@@ -1,31 +1,31 @@
 {
-  "versionCode": 23,
-  "versionName": "0.22.0",
-  "apk": "venus-0.22.0.apk",
-  "size": 14749653,
-  "sha256": "34bc853b21978af6687f55b0d03b45cb37e85b1c89dce787e78e4d9ee0e14f44",
+  "versionCode": 24,
+  "versionName": "0.23.0",
+  "apk": "venus-0.23.0.apk",
+  "size": 15304346,
+  "sha256": "285235c7b1804f19678102df40404990fee2e533250e3b776c2516beaf141d1d",
   "minSdk": 26,
   "notes": {
     "fr": [
-      "Mes menus passe à 500 recettes, avec photo",
-      "Classées par moment, par type (soupes, salades, pâtes…) et par spécialité (Tunisie, Italie, Asie…)",
-      "Nouvelle recherche : tapez un plat ou un ingrédient",
-      "Entrées, accompagnements et boissons rejoignent les dîners et les douceurs",
-      "Depuis la 0.21.0 : vos rappels s'ouvrent en grand, avec sonnerie et vibration à régler"
+      "Nouveau : « Mon compte » dans le profil, avec un formulaire ou Google, dès l'ouverture des inscriptions",
+      "À l'ouverture, un compte gratuit sera demandé pour Mes bons plans, Ma séance et Mes menus",
+      "Mes rappels, Mon cycle, Mes courses et Mon budget marchent sans compte et restent sur ce téléphone",
+      "Vous pouvez corriger ou supprimer votre compte à tout moment",
+      "Depuis la 0.21.0 : rappels en grande fenêtre, et 500 recettes dans Mes menus"
     ],
     "en": [
-      "My menus now has 500 recipes, with photos",
-      "Sorted by meal, by type (soups, salads, pasta…) and by speciality (Tunisia, Italy, Asia…)",
-      "New search: type a dish or an ingredient",
-      "Starters, sides and drinks join the dinners and sweets",
-      "Since 0.21.0: reminders open full screen, with a ringtone and vibration you can adjust"
+      "New: \"My account\" in your profile, with a form or Google, as soon as sign-ups open",
+      "Once they open, My deals, My workout and My menus will need a free account",
+      "My reminders, My cycle, My shopping and My budget work without an account and stay on this phone",
+      "You can correct or delete your account at any time",
+      "Since 0.21.0: full-window reminders, and 500 recipes in My menus"
     ],
     "ar": [
-      "أصبح في وجباتي 500 وصفة مع صور",
-      "مرتبة حسب الوقت والنوع (شوربات، سلطات، معكرونة…) والمطبخ (تونس، إيطاليا، آسيا…)",
-      "بحث جديد: اكتبي اسم طبق أو مكوّن",
-      "مقبلات وأطباق جانبية ومشروبات إلى جانب العشاء والحلويات",
-      "منذ 0.21.0: تظهر التذكيرات على كامل الشاشة، مع رنين واهتزاز يمكنكِ ضبطهما"
+      "جديد: «حسابي» في الملف الشخصي، عبر استمارة أو Google، فور فتح التسجيل",
+      "عند فتحه، ستحتاج أقسام عروض لكِ وتمريني ووجباتي إلى حساب مجاني",
+      "تعمل تذكيراتي ودورتي ومشترياتي وميزانيتي دون حساب وتبقى على هذا الهاتف",
+      "يمكنكِ تصحيح حسابكِ أو حذفه في أي وقت",
+      "منذ الإصدار 0.21.0: تذكيرات في نافذة كبيرة، و500 وصفة في وجباتي"
     ]
   }
 }
