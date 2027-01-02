@@ -1,28 +1,31 @@
 {
-  "versionCode": 22,
-  "versionName": "0.21.0",
-  "apk": "venus-0.21.0.apk",
-  "size": 9822777,
-  "sha256": "231cd68c73635936956d46826d8af87e642f1ec65465c66102dc33f1e22c539e",
+  "versionCode": 23,
+  "versionName": "0.22.0",
+  "apk": "venus-0.22.0.apk",
+  "size": 14749653,
+  "sha256": "34bc853b21978af6687f55b0d03b45cb37e85b1c89dce787e78e4d9ee0e14f44",
   "minSdk": 26,
   "notes": {
     "fr": [
-      "Vos rappels s'ouvrent en grand, même si Venus est fermée et l'écran éteint",
-      "Choisissez la sonnerie, la vibration, et si elle insiste jusqu'à votre réponse",
-      "« C'est fait », « Dans 10 min » ou « Plus tard… » directement depuis le rappel",
-      "Tout se règle et s'essaie dans Mes rappels, roue dentée ; le texte peut rester caché"
+      "Mes menus passe à 500 recettes, avec photo",
+      "Classées par moment, par type (soupes, salades, pâtes…) et par spécialité (Tunisie, Italie, Asie…)",
+      "Nouvelle recherche : tapez un plat ou un ingrédient",
+      "Entrées, accompagnements et boissons rejoignent les dîners et les douceurs",
+      "Depuis la 0.21.0 : vos rappels s'ouvrent en grand, avec sonnerie et vibration à régler"
     ],
     "en": [
-      "Your reminders open full size, even when Venus is closed and the screen is off",
-      "Choose the sound, the vibration, and whether it keeps going until you respond",
-      "\"Done\", \"In 10 min\" or \"Later…\" right from the reminder",
-      "Set and try it all in My reminders, gear button; the text can stay hidden"
+      "My menus now has 500 recipes, with photos",
+      "Sorted by meal, by type (soups, salads, pasta…) and by speciality (Tunisia, Italy, Asia…)",
+      "New search: type a dish or an ingredient",
+      "Starters, sides and drinks join the dinners and sweets",
+      "Since 0.21.0: reminders open full screen, with a ringtone and vibration you can adjust"
     ],
     "ar": [
-      "تظهر تذكيراتكِ بحجم كبير، حتى لو كان Venus مغلقًا والشاشة مطفأة",
-      "اختاري النغمة والاهتزاز، وهل يستمر التنبيه حتى تجيبي",
-      "«تمّ» أو «بعد 10 دقائق» أو «لاحقًا…» من التذكير مباشرة",
-      "كل شيء يُضبط ويُجرَّب في تذكيراتي، زر الترس، ويمكن إخفاء النص"
+      "أصبح في وجباتي 500 وصفة مع صور",
+      "مرتبة حسب الوقت والنوع (شوربات، سلطات، معكرونة…) والمطبخ (تونس، إيطاليا، آسيا…)",
+      "بحث جديد: اكتبي اسم طبق أو مكوّن",
+      "مقبلات وأطباق جانبية ومشروبات إلى جانب العشاء والحلويات",
+      "منذ 0.21.0: تظهر التذكيرات على كامل الشاشة، مع رنين واهتزاز يمكنكِ ضبطهما"
     ]
   }
 }
