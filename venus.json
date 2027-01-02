@@ -1,28 +1,28 @@
 {
-  "versionCode": 21,
-  "versionName": "0.20.0",
-  "apk": "venus-0.20.0.apk",
-  "size": 9767533,
-  "sha256": "65fd89b8b37cb79bb43fc5f5a0f8fc4d8b990d2be99c1bfda29988f95799e46c",
+  "versionCode": 22,
+  "versionName": "0.21.0",
+  "apk": "venus-0.21.0.apk",
+  "size": 9822777,
+  "sha256": "231cd68c73635936956d46826d8af87e642f1ec65465c66102dc33f1e22c539e",
   "minSdk": 26,
   "notes": {
     "fr": [
-      "Nouvelle rubrique Mes menus : 36 recettes faciles, avec des ingrédients de partout",
-      "Une idée pour ce soir, ou les dîners de toute la semaine en un geste",
-      "Les ingrédients partent dans Mes courses, additionnés pour le nombre de personnes",
-      "« Avec ce que j'ai » trouve une recette dans votre cuisine ; vos préférences sont respectées"
+      "Vos rappels s'ouvrent en grand, même si Venus est fermée et l'écran éteint",
+      "Choisissez la sonnerie, la vibration, et si elle insiste jusqu'à votre réponse",
+      "« C'est fait », « Dans 10 min » ou « Plus tard… » directement depuis le rappel",
+      "Tout se règle et s'essaie dans Mes rappels, roue dentée ; le texte peut rester caché"
     ],
     "en": [
-      "New section, My menus: 36 easy recipes with ingredients found everywhere",
-      "An idea for tonight, or a whole week of dinners in one tap",
-      "Ingredients go to My shopping, added up for the number of people",
-      "\"With what I have\" finds a recipe in your kitchen; your preferences are respected"
+      "Your reminders open full size, even when Venus is closed and the screen is off",
+      "Choose the sound, the vibration, and whether it keeps going until you respond",
+      "\"Done\", \"In 10 min\" or \"Later…\" right from the reminder",
+      "Set and try it all in My reminders, gear button; the text can stay hidden"
     ],
     "ar": [
-      "قسم جديد، وجباتي: 36 وصفة سهلة بمكونات متوفرة في كل مكان",
-      "فكرة لهذا المساء، أو عشاء الأسبوع كله بلمسة واحدة",
-      "تُضاف المكونات إلى مشترياتي مجموعة حسب عدد الأشخاص",
-      "«بما لديّ» يجد وصفة من مطبخكِ، مع مراعاة تفضيلاتكِ"
+      "تظهر تذكيراتكِ بحجم كبير، حتى لو كان Venus مغلقًا والشاشة مطفأة",
+      "اختاري النغمة والاهتزاز، وهل يستمر التنبيه حتى تجيبي",
+      "«تمّ» أو «بعد 10 دقائق» أو «لاحقًا…» من التذكير مباشرة",
+      "كل شيء يُضبط ويُجرَّب في تذكيراتي، زر الترس، ويمكن إخفاء النص"
     ]
   }
 }
